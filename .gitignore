@@ -1,0 +1,10 @@
+/build*/
+/out/
+/results/
+*.o
+*.ptx
+*.so
+*.cubin
+__pycache__/
+.venv/
+.ruff_cache/
